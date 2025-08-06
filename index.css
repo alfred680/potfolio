@@ -1,0 +1,332 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    
+}
+
+.cantainer {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 20px 100px;
+}
+
+.top-head {
+    font-family: "Mulish", sans-serif;
+}
+
+
+
+
+
+
+
+
+.list-items {
+    list-style: none;
+    display: inline;
+    margin: 0px 20px;
+    font-weight: 600; 
+
+}
+
+
+.links {
+    text-decoration: none;
+    color: black;
+
+
+}
+
+.links:hover {
+    text-decoration: underline;
+    color: red;
+}
+
+
+#home{
+    margin:18%  0px 0px 6% ;
+    margin-left: 120px;
+}
+
+#name-head {
+    font-family: "Intel One Mono", monospace;
+}
+
+#intro-paragraph {
+    line-height: 1.2;
+    font-family: "Intel One Mono", monospace;
+}
+
+.link{
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 10px ;
+    margin-top: 10px;
+    display: inline-block;
+    margin-left: 60px;
+}
+.image{
+    height:70%;
+    width: 50%;
+    position: absolute;
+    right: 20px;
+    bottom: 0px;
+    
+  
+
+}
+
+#boy{
+    width: 500px;
+    height: auto;
+}
+#programming_images{
+    width: 200px;
+    height: auto;
+}
+
+.group1{
+    position: absolute ;
+    bottom:0px;
+    left : 50%;
+    transform: translateX(-50%);
+    transition: 2s,1s;
+}
+.image:hover #programming_images{
+    bottom: 400px;
+}
+    
+
+.image:hover #boy{
+    left: 40%;
+}
+
+#about{
+    margin: 25% 0px 0px 8%;
+}
+
+.subhead{
+    text-align: center;
+}
+.about-body{
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    
+    align-items: center;
+    gap: 30px;
+}
+
+#about-me{
+    color: rgb(42, 24, 128); 
+    font-size: 40px;
+}
+
+
+#intro{
+    font-size: 20px;
+}
+#intro-paragraph{
+     font-family: "Playfair Display", serif;
+     font-size: 20px;
+     
+}
+
+
+.about-contact{
+   margin: 18px 0px 0px 10px;
+   font-size: 20px;
+}
+
+#skills{
+    margin: 10% 0px 0px 8%;
+}
+
+.headskill{
+    color: rgb(30, 87, 8);
+    text-align: center;
+    font-size: 40px;
+}
+
+.skill-body{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
+   
+    
+
+}
+.bars{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px;
+    
+    position: relative;
+
+}
+
+
+
+
+
+
+.full-bar{
+    height: 10px;
+    width: 100%;
+    background-color: black;
+    position: absolute;
+    margin: 30px 0px 0px 0px;
+    
+}
+
+
+.Angular{
+    width: 0%;
+    background-color: rgb(18, 18, 228);
+}
+
+
+
+.html{
+    width: 88%;
+    background-color: rgb(18, 18, 228);
+}
+
+.CSS{
+    width: 80%;
+    background-color: rgb(18, 18, 228);
+}
+
+#projects{
+    margin: 20px;
+}
+
+#project-head{
+    text-align: center;
+    font-size: 50px;
+    color: rgb(19, 45, 92);
+}
+.project-design{
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 160px;
+    
+
+
+}
+
+.Project{
+    margin: 80px 200px 0px 20px;
+    border: solid;
+    gap: 20PX;
+    height: 350px;
+  
+}
+
+#Projectsub{
+    font-size: 40px;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.project-row{
+    display: flex;
+    align-items: center;
+}
+
+
+
+.barpercentage{
+    font-weight: 1000;
+}
+
+#CONTACT{
+    margin: 12% 0px 0px 0px;
+    background-color: antiquewhite;
+    width: 100%;
+    height: 30%;
+
+}
+
+
+#contacthead{
+    font-size: 60px;
+    text-align: center;
+
+}
+
+
+
+.contact-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+
+.logo{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 27px;
+
+}
+
+.brands{
+    color: black;
+    font-size: 2rem;
+}
+
+.logo:hover{
+    background-image:linear-gradient(white,blue,green ) ;
+}
+
+.logo:hover .brands{
+    color: white;
+    animation: rotate 3s;
+}
+
+@keyframes  rotate {
+    0%{
+        transform:rotate(30deg);
+    }
+    20%{
+        transform:rotate(-30deg);
+    }
+    40%{
+        transform:rotate(30deg);
+    }
+    60%{
+        transform:rotate(-30deg);
+    }
+    80%{
+        transform:rotate(30deg);
+    }
+    100%{
+        transform:rotate(-30deg);
+    }
+    
+}
+
+#copyright{
+    text-align: center;
+    margin-top: 60px;
+}
